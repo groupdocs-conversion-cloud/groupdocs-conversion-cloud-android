@@ -25,7 +25,7 @@ repositories {
 ...
 dependencies {
     ...
-    implementation 'com.groupdocs:groupdocs-conversion-cloud:26.8'
+    implementation 'com.groupdocs:groupdocs-conversion-cloud-android:26.12'
 }
 ```
 
